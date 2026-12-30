@@ -22,6 +22,10 @@ export const weddingConfig = {
   groom: {
     fullName: 'Mossadequl Jahid',
     shortName: 'Jahid',
+    parents: {
+      father: 'Md Hafez Ahmed',
+      mother: 'Rehena Begum',
+    },
   },
   date: {
     iso: '2027-01-08T00:00:00',

@@ -160,7 +160,7 @@ export const SaveTheDateSection: React.FC = () => {
             fontSize: '1.25rem',
           }}
         >
-          P &amp; J
+          {weddingConfig.bride.shortName.charAt(0)} &amp; {weddingConfig.groom.shortName.charAt(0)}
         </motion.div>
 
         {/* Arched Paper Card */}
