@@ -87,7 +87,7 @@ export const ClosingBlessingSection: React.FC = () => (
         className="font-script-luxury"
         style={{ color: 'var(--rose-deep)', fontSize: '1.55rem', lineHeight: 1 }}
       >
-        {weddingConfig.bride.shortName.charAt(0)} &amp; {weddingConfig.groom.shortName.charAt(0)}
+        P &amp; J
       </div>
       <h2
         className="font-serif-luxury"
